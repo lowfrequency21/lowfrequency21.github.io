@@ -1,0 +1,46 @@
+{
+  "name": "Frank",
+  "subtitle": "Jazz · Kontrabass · Hamburg",
+  "intro": "Musik entsteht im Zusammenspiel. Hier finden Sie Hörproben, Konzerttermine und Einblicke in meine Arbeit am Kontrabass.",
+  "about": "Willkommen auf meiner musikalischen Webseite. Hier entsteht mein persönliches Porträt als Jazz-Kontrabassist.",
+  "email": "",
+  "phone": "",
+  "tracks": [
+    {
+      "title": "Hörprobe 1",
+      "description": "Eigene Aufnahme hier ergänzen",
+      "file": ""
+    },
+    {
+      "title": "Hörprobe 2",
+      "description": "Eigene Aufnahme hier ergänzen",
+      "file": ""
+    }
+  ],
+  "concerts": [
+    {
+      "date": "2027-06-12",
+      "title": "Beispiel: Jazzkonzert",
+      "venue": "Veranstaltungsort ergänzen",
+      "city": "Hamburg",
+      "info": "Beispieltermin, bitte ersetzen"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Beispiel: Konzertarchiv",
+      "venue": "Veranstaltungsort ergänzen",
+      "city": "Hamburg",
+      "info": "Beispieltermin, bitte ersetzen"
+    }
+  ],
+  "photos": [
+    {
+      "file": "bilder/kontrabass-detail.png",
+      "caption": "Kontrabass · Stimmungsbild"
+    },
+    {
+      "file": "bilder/studio.png",
+      "caption": "Jazz · Proberaum"
+    }
+  ]
+}
