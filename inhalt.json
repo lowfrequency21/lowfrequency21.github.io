@@ -1,10 +1,10 @@
 {
-  "name": "Frank",
+  "name": "Frank Hoffmeister",
   "subtitle": "Jazz · Kontrabass · Hamburg",
-  "intro": "Musik entsteht im Zusammenspiel. Hier finden Sie Hörproben, Konzerttermine und Einblicke in meine Arbeit am Kontrabass.",
+  "intro": "Der Groove beginnt beim Bass. Musik entsteht im Zusammenspiel.",
   "about": "Willkommen auf meiner musikalischen Webseite. Hier entsteht mein persönliches Porträt als Jazz-Kontrabassist.",
-  "email": "",
-  "phone": "",
+  "email": "hoffmeister-hamburg@web.de",
+  "phone": "+49 1724073503",
   "tracks": [
     {
       "title": "Hörprobe 1",
@@ -19,18 +19,151 @@
   ],
   "concerts": [
     {
-      "date": "2027-06-12",
-      "title": "Beispiel: Jazzkonzert",
-      "venue": "Veranstaltungsort ergänzen",
-      "city": "Hamburg",
-      "info": "Beispieltermin, bitte ersetzen"
+      "date": "2024-03-03",
+      "title": "Auftritt",
+      "venue": "Lustis",
+      "city": "Schenefeld",
+      "info": "Private Jazz"
     },
     {
-      "date": "2026-10-03",
-      "title": "Beispiel: Konzertarchiv",
-      "venue": "Veranstaltungsort ergänzen",
+      "date": "2024-04-11",
+      "title": "Opener Jam Session",
+      "venue": "Brückenstern",
       "city": "Hamburg",
-      "info": "Beispieltermin, bitte ersetzen"
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2024-06-09",
+      "title": "Auftritt im Rahmen 48H Wilhelmsburg",
+      "venue": "48H Wilhelmsburg",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2024-07-09",
+      "title": "Auftritt auf dem Sommerfest",
+      "venue": "Aurubis AG",
+      "city": "",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2025-03-13",
+      "title": "Opener Jam Session",
+      "venue": "Brückenstern",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2025-04-04",
+      "title": "Auftritt",
+      "venue": "Finnegan",
+      "city": "Lübeck",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2025-05-06",
+      "title": "Opener Jam Session",
+      "venue": "Kobl",
+      "city": "Kiel",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2025-06-13",
+      "title": "Auftritt im Rahmen 48H Wilhelmsburg",
+      "venue": "48H Wilhelmsburg",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2025-06-15",
+      "title": "Auftritt im Rahmen 48H Wilhelmsburg",
+      "venue": "48H Wilhelmsburg",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2025-08-21",
+      "title": "Auftritt",
+      "venue": "Café Missingsch",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2026-01-09",
+      "title": "Opener Jam Session",
+      "venue": "Brückenstern",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2026-06-14",
+      "title": "Auftritt im Rahmen 48H Wilhelmsburg",
+      "venue": "48H Wilhelmsburg",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2026-06-20",
+      "title": "Auftritt",
+      "venue": "Jeff’s Cheese Cake Café",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2026-07-04",
+      "title": "Musik zur Olivenölverkostung",
+      "venue": "Melanchton Gem.",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2026-08-08",
+      "title": "Opener Jam Session",
+      "venue": "Kulturladen St. Georg",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2026-08-21",
+      "title": "Auftritt",
+      "venue": "Lustis",
+      "city": "Schenefeld",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2026-09-06",
+      "title": "Auftritt",
+      "venue": "Jeff’s Cheese Cake Café",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Opener Jam Session",
+      "venue": "Kulturladen St. Georg",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Opener Jam Session",
+      "venue": "Brückenstern",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
+    },
+    {
+      "date": "2027-03-09",
+      "title": "Opener Jam Session",
+      "venue": "Brückenstern",
+      "city": "Hamburg",
+      "info": "Private Jazz"
+    },
+    {
+      "date": "2027-04-09",
+      "title": "Konzert",
+      "venue": "Ev. Freikirchliche Gemeinde Hamm",
+      "city": "Hamburg",
+      "info": "TRAF-O Jazz"
     }
   ],
   "photos": [
@@ -42,5 +175,6 @@
       "file": "bilder/studio.png",
       "caption": "Jazz · Proberaum"
     }
-  ]
+  ],
+  "web": "fhoffmeister.de"
 }
